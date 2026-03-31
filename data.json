@@ -1,0 +1,11 @@
+{
+    "stats": {
+        "total_users": 0,
+        "total_orders": 0,
+        "daily_orders": 0,
+        "last_reset": "2024-01-01",
+        "users_list": []
+    },
+    "orders": {},
+    "users_session": {}
+}
